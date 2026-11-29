@@ -4,8 +4,8 @@
  * per-job overrides by scanning the filesystem.
  */
 export const DISCIPLINE_ROLES = [
-  "senior-frontend",
   "fullstack",
+  "senior-frontend",
   "ai-engineer",
   "junior-embedded-software-engineer",
   "3d-designer",
