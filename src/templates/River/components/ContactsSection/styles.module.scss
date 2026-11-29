@@ -77,10 +77,13 @@
     grid-area: socials;
     margin-bottom: 0;
 
+    // Wider screens and the PDF: a link that does not fit moves to the next
+    // row whole, an address is never broken (ATS parsers read it as text)
     @include respond-to(md) {
       display: flex;
+      flex-wrap: wrap;
       font-size: 1rem;
-      gap: var(--space-xl);
+      gap: var(--space-xs) var(--space-xl);
       justify-content: center;
     }
 
@@ -93,8 +96,14 @@
       text-decoration: none;
       transition: color 0.2s ease;
 
+      @include respond-to(md) {
+        flex-shrink: 0;
+      }
+
       & p {
         font-size: 0.65rem;
+
+        // Phones only: the two narrow columns cannot fit a whole address
         overflow-wrap: anywhere;
 
         @include respond-to(sm) {
@@ -103,6 +112,8 @@
 
         @include respond-to(md) {
           font-size: 1rem;
+          overflow-wrap: normal;
+          white-space: nowrap;
         }
       }
 
