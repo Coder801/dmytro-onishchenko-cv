@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.3.0...v1.4.0) (2026-11-29)
+
+
+### Features
+
+* make the full-stack resume the main one ([8fe7021](https://github.com/Coder801/dmytro-onishchenko-cv/commit/8fe702114a275e14b47ab197bf19732c2f4371d9))
+
 ## [1.3.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.2.1...v1.3.0) (2026-11-29)
 
 
