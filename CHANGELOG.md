@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.2.1...v1.3.0) (2026-11-29)
+
+
+### Features
+
+* **data:** remove Facebook from the contacts ([a50b1f1](https://github.com/Coder801/dmytro-onishchenko-cv/commit/a50b1f1e45740febfc1a7cfaa43ce5b01b5808e2))
+
+
+### Bug Fixes
+
+* **contacts:** never break a profile address on wide screens and in the PDF ([fe27615](https://github.com/Coder801/dmytro-onishchenko-cv/commit/fe276152ea0b99dcd28cedaa80da755e247b7414))
+
 ### [1.2.1](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.2.0...v1.2.1) (2026-11-29)
 
 
