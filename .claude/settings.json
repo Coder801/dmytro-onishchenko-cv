@@ -33,7 +33,7 @@
       "Bash(graphify path *)",
       "Bash(graphify affected *)"
     ],
-    "deny": ["Bash(git push:*)", "Bash(git merge:*)", "Bash(git rebase:*)"]
+    "deny": []
   },
   "hooks": {
     "PreToolUse": [
