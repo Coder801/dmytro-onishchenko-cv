@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.1.3...v1.2.0) (2026-11-29)
+
+
+### Features
+
+* **data:** add GraphQL, AWS/Azure, Redis, embeddings and vector DB to fullstack positions ([44d676f](https://github.com/Coder801/dmytro-onishchenko-cv/commit/44d676f693e62adc5748e33001267aef67d08124))
+* **resume:** make the text layer of the PDF easier for ATS parsers ([fa79e72](https://github.com/Coder801/dmytro-onishchenko-cv/commit/fa79e72be203715d1a76eb9ddeea0c32b5faad2c))
+
 ### [1.1.3](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.1.2...v1.1.3) (2026-11-29)
 
 
