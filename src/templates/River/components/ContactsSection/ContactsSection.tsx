@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Section } from "@/components/Section/Section";
 import { SocialLink } from "@/components/SocialLink";
 import { Typography } from "@/ui/Typography";
+import { formatProfileUrl } from "@/utils";
 
 import styles from "./styles.module.scss";
 import { ContactsSectionProps } from "./types";
@@ -34,7 +35,9 @@ export const ContactsSection: FC<ContactsSectionProps> = ({
               className={styles.link}
               link={social.link}
             >
-              {social.label}
+              {/* The address, not the handle: ATS parsers recognise
+                  "linkedin.com/in/..." but not "dmitryonischenko" */}
+              {formatProfileUrl(social.link)}
             </SocialLink>
           ))}
         </div>

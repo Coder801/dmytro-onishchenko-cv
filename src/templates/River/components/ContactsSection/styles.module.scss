@@ -10,11 +10,17 @@
   }
 }
 
+// Contacts are not positioned (`position: static`, also over the
+// decorative-heading mixin and SocialLink): positioned boxes are painted after
+// the normal flow, and Chromium writes text to the PDF in paint order, so the
+// contacts ended up last in the text layer, where ATS parsers do not look.
 .container {
   display: grid;
   gap: 0;
   grid-template-areas: "socials contact";
-  grid-template-columns: 1fr 1fr;
+
+  // minmax(0, 1fr): the long profile addresses must not widen the columns
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   margin-bottom: var(--space-sm);
 
   @include respond-to(md) {
@@ -42,7 +48,7 @@
       justify-content: flex-end;
       line-height: unset;
       margin: 0;
-      position: relative;
+      position: static;
       text-align: right;
 
       &::before,
@@ -59,6 +65,7 @@
 
         font-size: 1rem;
         overflow-wrap: normal;
+        position: static;
         white-space: nowrap;
       }
     }
@@ -81,11 +88,14 @@
       align-items: center;
       display: inline-flex;
       gap: var(--space-xs);
+      min-width: 0;
+      position: static;
       text-decoration: none;
       transition: color 0.2s ease;
 
       & p {
         font-size: 0.65rem;
+        overflow-wrap: anywhere;
 
         @include respond-to(sm) {
           font-size: 0.8rem;

@@ -41,5 +41,6 @@
   "sitemap": "Job Applications",
   "disciplines": "Disciplines",
   "additionalSkills": "Additional Skills",
-  "hobbies": "Hobbies & Interests"
+  "hobbies": "Hobbies & Interests",
+  "earlierPositions": "Earlier: {{position}} at {{companies}} ({{period}})"
 }
