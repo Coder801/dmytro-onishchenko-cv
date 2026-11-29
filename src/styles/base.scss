@@ -37,6 +37,54 @@ body {
   }
 }
 
+// Paginated A4 PDF (full CV, ?pdf=a4 sets html[data-pdf="a4"]): page margins.
+// The one-page PDF (short CV) keeps the default page without margins, so its
+// height still matches the content.
+@page paginated {
+  margin: 10mm 8mm;
+}
+
+html[data-pdf="a4"] body {
+  page: paginated;
+}
+
+@media print {
+  // Denser layout for the paginated PDF only: ~11pt text after the PDF service
+  // scale, and tighter spacing. Not for the one-page PDF: the service measures
+  // its height on screen, so a denser print would leave an empty tail.
+  // The attribute selector outranks typography.scss and the :root tokens
+  // that every SCSS module re-emits via variables.scss.
+  html[data-pdf="a4"]:root {
+    --space-xs: 5px;
+    --space-sm: 7px;
+    --space-md: 9px;
+    --space-lg: 12px;
+    --space-xl: 14px;
+
+    font-size: 17px;
+  }
+
+  html[data-pdf="a4"] p,
+  html[data-pdf="a4"] li {
+    line-height: 1.45;
+  }
+
+  // No break right after a heading or inside a paragraph / list item
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    break-after: avoid;
+  }
+
+  p,
+  li {
+    break-inside: avoid;
+  }
+}
+
 * {
   box-sizing: border-box;
   margin: 0;

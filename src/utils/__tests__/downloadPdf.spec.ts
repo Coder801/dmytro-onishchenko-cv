@@ -80,6 +80,7 @@ describe("downloadPdf", () => {
         body: JSON.stringify({
           currentPage: "https://example.com/page?lang=en",
           currentLanguage: "en",
+          format: "full",
           size: {
             width: 832,
             height: 1532,
@@ -221,6 +222,26 @@ describe("downloadPdf", () => {
     expect(mockAnchor.download).toBe(
       "dmytro-onishchenko-senior-frontend-en.pdf",
     );
+  });
+
+  it("should request paginated A4 for the full CV", async () => {
+    vi.spyOn(document, "getElementById").mockReturnValue({
+      scrollWidth: 800,
+      scrollHeight: 1500,
+    } as HTMLElement);
+    mockFetch.mockResolvedValue({
+      ok: true,
+      blob: vi.fn().mockResolvedValue(new Blob(["pdf"])),
+    });
+    mockCreateElement.mockReturnValue({ href: "", download: "", click: mockClick });
+
+    await downloadPdf(() => {}, { showAllWorkHistory: true });
+
+    const body = JSON.parse(mockFetch.mock.calls[0][1].body);
+    expect(body.format).toBe("a4");
+    const url = new URL(body.currentPage);
+    expect(url.searchParams.get("showAllWorkHistory")).toBe("true");
+    expect(url.searchParams.get("pdf")).toBe("a4");
   });
 
   it("should use pdf-content dimensions with padding", async () => {

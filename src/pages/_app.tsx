@@ -1,11 +1,22 @@
+// Static (non-variable) font files: Chromium embeds variable fonts into PDFs as
+// Type 3 glyphs without word spacing, so ATS parsers read headings as one word
+// ("SeniorSoftwareEngineer"). Static fonts are embedded as TrueType with spaces.
+import "@fontsource/oswald/300.css";
+import "@fontsource/oswald/400.css";
+import "@fontsource/oswald/500.css";
+import "@fontsource/oswald/700.css";
+import "@fontsource/roboto/300.css";
+import "@fontsource/roboto/400.css";
+import "@fontsource/roboto/500.css";
+import "@fontsource/roboto/700.css";
 import "@/styles/base.scss";
 import "@/styles/typography.scss";
 import "@/translate/i18n";
 
 import type { AppProps } from "next/app";
-import { Oswald, Roboto } from "next/font/google";
 import Head from "next/head";
 import { appWithTranslation } from "next-i18next";
+import { useEffect } from "react";
 import { Provider } from "react-redux";
 
 import { BuildVersion } from "@/components/BuildVersion";
@@ -13,21 +24,20 @@ import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { AppProvider } from "@/context/AppContext";
 import { store } from "@/store";
 
-const roboto = Roboto({
-  subsets: ["latin", "cyrillic"],
-  weight: ["300", "400", "500", "700"],
-  display: "swap",
-  variable: "--font-roboto",
-});
+function MyApp({ Component, pageProps, router }: AppProps) {
+  const pdfMode = router.query.pdf;
 
-const oswald = Oswald({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "700"],
-  display: "swap",
-  variable: "--font-gluten",
-});
+  // The PDF service opens the page with ?pdf=a4 for the paginated full CV;
+  // base.scss gives that mode A4 page margins.
+  useEffect(() => {
+    const root = document.documentElement;
+    if (pdfMode === "a4") {
+      root.dataset.pdf = "a4";
+    } else {
+      delete root.dataset.pdf;
+    }
+  }, [pdfMode]);
 
-function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
       <GoogleAnalytics />
@@ -58,10 +68,7 @@ function MyApp({ Component, pageProps }: AppProps) {
           />
         </Head>
         <AppProvider>
-          <Component
-            {...pageProps}
-            className={`${roboto.variable} ${oswald.variable}`}
-          />
+          <Component {...pageProps} />
         </AppProvider>
         <BuildVersion />
       </Provider>

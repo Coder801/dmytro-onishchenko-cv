@@ -21,8 +21,13 @@ export const downloadPdf = async (
 
   const pageUrl = new URL(window.location.href);
 
+  // Full CV: paginated A4 (the page turns on its @page margins via ?pdf=a4).
+  // Short CV: one page as tall as the content.
+  const format = options.showAllWorkHistory ? "a4" : "full";
+
   if (options.showAllWorkHistory) {
     pageUrl.searchParams.set("showAllWorkHistory", "true");
+    pageUrl.searchParams.set("pdf", "a4");
   }
 
   pageUrl.searchParams.set("lang", currentLanguage);
@@ -34,6 +39,7 @@ export const downloadPdf = async (
       body: JSON.stringify({
         currentPage: pageUrl.toString(),
         currentLanguage,
+        format,
         size: {
           width: Math.max((pdfContent?.scrollWidth || 0) + 32),
           height: Math.max((pdfContent?.scrollHeight || 0) + 32),
