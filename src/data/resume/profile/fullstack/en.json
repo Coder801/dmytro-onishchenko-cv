@@ -91,7 +91,9 @@
         "Claude Code",
         "NextJS/React",
         "TypeScript",
-        "Module Federation"
+        "Module Federation",
+        "Embeddings",
+        "Vector DB"
       ],
       "description": "Platform for monitoring and managing cloud servers and virtual machines (continued after the team moved from StarWind to DataCore Software). Owned the microfrontend architecture and led the adoption of AI in the engineering workflow.",
       "keyAchievements": [
@@ -157,7 +159,8 @@
         "Electron",
         "React Native",
         "Browser Extensions",
-        "PWA"
+        "PWA",
+        "GraphQL"
       ],
       "description": "Personal data protection product: web, mobile, and desktop apps with a zero-knowledge approach and strict client-side security requirements.",
       "keyAchievements": [
@@ -178,7 +181,9 @@
         "Symfony",
         "React/Redux",
         "JavaScript/TypeScript",
-        "WebRTC"
+        "WebRTC",
+        "AWS/Azure",
+        "Redis"
       ],
       "description": "Outsourcing projects in banking, e-commerce, and internal tools - React frontends with Node.js, Python (Django), and PHP (Symfony) backends.",
       "keyAchievements": [
