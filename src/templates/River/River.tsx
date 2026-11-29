@@ -75,7 +75,10 @@ export const River: FC<RiverProps> = ({
 
         <SummarySection intro={summary.intro} />
 
-        <SkillsSection skills={profile.skills} />
+        <SkillsSection
+          skills={profile.skills}
+          categories={profile.skillsByCategory}
+        />
 
         {!workHistoryAtEnd && workHistorySection}
 

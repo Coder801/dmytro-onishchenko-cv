@@ -110,7 +110,7 @@ export const Main: FC<MainProps> = ({
           <Typography key={item.title}>
             • {item.title}
             {item.organization ? ` (${item.organization})` : ""}
-            {item.description ? ` — ${item.description}` : ""}
+            {item.description ? ` - ${item.description}` : ""}
           </Typography>
         ))}
       </div>

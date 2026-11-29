@@ -1,7 +1,7 @@
 .categories {
   display: flex;
   flex-direction: column;
-  gap: var(--space-m);
+  gap: var(--space-sm);
 }
 
 .category {
@@ -10,8 +10,10 @@
   gap: var(--space-xs);
 }
 
-.categoryTitle {
+.category > .categoryTitle {
+  font-size: 1rem;
   font-weight: 600;
+  line-height: 1.4;
   text-align: center;
 }
 
