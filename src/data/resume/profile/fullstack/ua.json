@@ -1,5 +1,268 @@
 {
   "profile": {
-    "position": "Software Engineer"
-  }
+    "position": "Senior Full-Stack Engineer | AI",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "NodeJS",
+      "Python",
+      "NextJS",
+      "React",
+      "REST API",
+      "PostgreSQL",
+      "MongoDB",
+      "SQL/NoSQL",
+      "LLM Agents",
+      "RAG",
+      "Claude Code",
+      "OpenAI",
+      "Prompt Engineering",
+      "Docker",
+      "CI/CD",
+      "Monorepo",
+      "Module Federation",
+      "Unit/Integration Testing",
+      "TDD",
+      "React Native",
+      "Electron",
+      "Web3",
+      "Git",
+      "Agile"
+    ],
+    "skillsByCategory": [
+      {
+        "category": "AI / LLM",
+        "skills": [
+          "LLM Agents",
+          "RAG",
+          "Claude Code",
+          "OpenAI",
+          "Prompt Engineering"
+        ]
+      },
+      {
+        "category": "Backend",
+        "skills": [
+          "NodeJS",
+          "Python",
+          "REST API",
+          "PostgreSQL",
+          "MongoDB",
+          "Django"
+        ]
+      },
+      {
+        "category": "Frontend",
+        "skills": [
+          "TypeScript",
+          "React/NextJS",
+          "Module Federation",
+          "React Native",
+          "Electron"
+        ]
+      },
+      {
+        "category": "DevOps & Testing",
+        "skills": [
+          "Docker",
+          "CI/CD",
+          "Monorepo",
+          "Unit/E2E Testing",
+          "TDD"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "intro": "Full-stack інженер із понад 10-річним досвідом розробки та запуску веб-, мобільних і desktop-продуктів на TypeScript, React/Next.js та Node.js. Останні два роки зосереджений на прикладному AI: спроєктував workflow на базі LLM-агентів у Claude Code, що пришвидшили розробку та виправлення багів на 70%, і побудував RAG-шар над внутрішньою документацією. На бекенді створюю Node.js-сервіси та REST API на PostgreSQL, працював з Python (Django) та PHP (Symfony).",
+    "items": []
+  },
+  "workHistory": [
+    {
+      "company": "DataCore Software",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2026-01",
+        "2026-09"
+      ],
+      "skills": [
+        "LLM Agents",
+        "RAG",
+        "Claude Code",
+        "NextJS/React",
+        "TypeScript",
+        "Module Federation"
+      ],
+      "description": "Платформа моніторингу та управління хмарними серверами та віртуальними машинами (продовження роботи після переходу команди зі StarWind у DataCore Software). Відповідав за мікрофронтенд-архітектуру та очолив впровадження AI у процес розробки.",
+      "keyAchievements": [
+        "Спроєктував та впровадив архітектуру агентів на базі Claude Code (кастомні agents, skills та hooks), що автоматизувала повторювані інженерні процеси - підготовку до код-рев'ю, тріаж багів, рефакторинг - пришвидшивши розробку та виправлення багів на 70%.",
+        "Побудував RAG-шар над внутрішньою документацією та runbook'ами, що дав інженерам та агентам швидкий і точний контекст для розслідування інцидентів та онбордингу.",
+        "Менторив 3-4 інженерів у впровадженні AI-практик розробки (дизайн agents/skills, побудова промптів, guardrails) та створив внутрішні гайдлайни, що стали командним playbook з адаптації AI-інструментів.",
+        "Масштабував мікрофронтенд-архітектуру на Module Federation та стандартизував кодову базу."
+      ]
+    },
+    {
+      "company": "Starwind Inc.",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2025-01",
+        "2026-01"
+      ],
+      "skills": [
+        "NextJS/React",
+        "TypeScript",
+        "Module Federation",
+        "Monorepo",
+        "LLM Agents",
+        "Testing"
+      ],
+      "description": "Розробляв UI платформи моніторингу та управління хмарними серверами та віртуальними машинами на NextJS/React та TypeScript, включно з мікрофронтенд-архітектурою з нуля.",
+      "keyAchievements": [
+        "Впровадив мікрофронтенди з Module Federation, включно з окремим проєктом для інтеграції та розвитку архітектури.",
+        "Розробив значну частину unit та end-to-end тестів з нуля, піднявши покриття з 0% до приблизно 70-80% та зменшивши кількість регресій.",
+        "Пілотував AI-практики розробки на базі Claude Code agents та skills для рутинних задач - скафолдинг компонентів, підтримка PR-рев'ю, генерація тестів - заклавши основу для agent-driven процесу, що пізніше масштабувався в DataCore."
+      ]
+    },
+    {
+      "company": "MetaChain",
+      "position": "Frontend Teamlead",
+      "date": [
+        "2024-04",
+        "2024-12"
+      ],
+      "skills": [
+        "NextJS/React",
+        "NodeJS",
+        "PostgreSQL",
+        "Web3",
+        "Ethers",
+        "VueJS"
+      ],
+      "description": "Довів web3-застосунок з нуля до production приблизно за 6-8 місяців у проєкті з фіксованими термінами, керуючи командою з 3 frontend- та 1 backend-розробника.",
+      "keyAchievements": [
+        "Спроєктував архітектуру застосунку з нуля та реалізував інтеграцію з web3-стеком (смарт-контракти, взаємодія з блокчейном).",
+        "Працював з backend-сервісами та підтримкою API (Node.js, PostgreSQL) для потреб продукту.",
+        "Розподіляв задачі, проводив code review та технічні синки."
+      ]
+    },
+    {
+      "company": "AURA",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2021-10",
+        "2024-04"
+      ],
+      "skills": [
+        "React/Redux",
+        "Electron",
+        "React Native",
+        "Browser Extensions",
+        "PWA"
+      ],
+      "description": "Продукт у сфері захисту персональних даних: web-, mobile- та desktop-додатки із zero-knowledge підходом та підвищеними вимогами до безпеки на клієнтській стороні.",
+      "keyAchievements": [
+        "Самостійно вів desktop-додаток на базі Electron від початку до кінця, включаючи адаптацію веб-логіки під desktop-середовище.",
+        "Самостійно розробляв та підтримував браузерні розширення для інтеграції з основним продуктом, брав участь у розробці мобільного додатку на React Native."
+      ]
+    },
+    {
+      "company": "EPAM Systems",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2020-02",
+        "2021-10"
+      ],
+      "skills": [
+        "NodeJS",
+        "Django",
+        "Symfony",
+        "React/Redux",
+        "JavaScript/TypeScript"
+      ],
+      "description": "Аутсорс-проєкти у банкінгу, e-commerce та internal tools - React-фронтенди з бекендами на Node.js, Python (Django) та PHP (Symfony).",
+      "keyAchievements": [
+        "Брав участь у розробці та підтримці кількох незалежних продуктів з різними вимогами та технічними стеками.",
+        "Працював з існуючим кодом, проводив рефакторинг та оптимізацію для підвищення стабільності й продуктивності."
+      ]
+    },
+    {
+      "company": "ZEO Alliance",
+      "position": "Frontend Developer",
+      "date": [
+        "2016-08",
+        "2020-02"
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Sentry",
+        "React Native"
+      ],
+      "description": "Високонавантажені веб-інтерфейси в маркетингових та R&D командах, включно з метриками, A/B тестами та аналізом користувацьких даних для покращення KPI.",
+      "keyAchievements": [
+        "Впровадив аналітику та систему метрик для відстеження поведінки користувачів і оцінки ефективності функцій.",
+        "Оптимізував процес підготовки email-кампаній, скоротивши час запуску розсилок приблизно на 50%."
+      ]
+    },
+    {
+      "company": "ARIO Industrial Inc",
+      "position": "Frontend Developer",
+      "date": [
+        "2013-04",
+        "2016-07"
+      ],
+      "skills": [
+        "JavaScript",
+        "Symfony",
+        "Laravel"
+      ],
+      "description": "Робота над масштабними комерційними проєктами та e-commerce вебсайтами, включно з адаптивними мобільними додатками.",
+      "keyAchievements": [
+        "Розробляв та підтримував high-traffic вебсайти і e-commerce платформи з адаптивними інтерфейсами.",
+        "Створював та оптимізовував мобільні адаптивні додатки для покращення UX і швидкодії.",
+        "Співпрацював з продуктовими та дизайнерськими командами для впровадження нових функцій і покращення конверсії."
+      ]
+    },
+    {
+      "company": "GeeksForLess Inc",
+      "position": "Markup Developer",
+      "date": [
+        "2011-11",
+        "2013-04"
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SQL"
+      ],
+      "description": "Конвертував дизайн-макети у чистий HTML/CSS/JS код. Створював веб-розмітку, промо-матеріали та логотипи.",
+      "keyAchievements": [
+        "Перетворював дизайн-макети у pixel-perfect веб-сторінки з адаптивним дизайном.",
+        "Розробляв веб-розмітку та інтерактивні елементи для промо-кампаній.",
+        "Створював логотипи та графічні матеріали для бренду і маркетингових матеріалів."
+      ]
+    },
+    {
+      "company": "GeeksForLess Inc",
+      "position": "Data Analyst",
+      "date": [
+        "2011-04",
+        "2011-10"
+      ],
+      "skills": [
+        "JavaScript",
+        "MSSQL",
+        "SQL",
+        "RegExp"
+      ],
+      "description": "Створював агенти для збору даних, виконував трансформацію та очистку даних, а також завантажував результати у SQL бази даних за допомогою ETL-фреймворків.",
+      "keyAchievements": [
+        "Розробляв ETL-процеси для автоматичного збору та обробки даних з різних джерел.",
+        "Виконував очищення та трансформацію даних для підвищення якості та консистентності.",
+        "Імпортував оброблені дані у SQL бази даних, оптимізуючи швидкість та продуктивність ETL-процесів."
+      ]
+    }
+  ]
 }

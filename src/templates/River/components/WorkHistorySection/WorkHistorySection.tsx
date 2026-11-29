@@ -18,7 +18,7 @@ type WorkHistorySectionProps = {
   showAll?: boolean;
 };
 
-const INITIAL_ITEMS_COUNT = 3;
+const INITIAL_ITEMS_COUNT = 5;
 const SHOW_DELAY_MS = 1000;
 
 export const WorkHistorySection: FC<WorkHistorySectionProps> = ({
