@@ -39,6 +39,11 @@
   }
 }
 
+.earlier {
+  border-top: 1px solid var(--color-text-primary);
+  padding-top: var(--space-lg);
+}
+
 .showMoreButton {
   @media print {
     display: none;

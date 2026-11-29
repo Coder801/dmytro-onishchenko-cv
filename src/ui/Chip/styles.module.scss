@@ -14,6 +14,17 @@
     padding: 0 var(--space-sm);
   }
 
+  // A comma after each chip but the last, for the text layer only: ATS parsers
+  // read "LLM Agents, RAG, Claude Code" instead of "LLM Agents RAG Claude Code".
+  // Zero width and nearly transparent; fully transparent or clipped text is
+  // dropped from the PDF by Chromium.
+  &:not(:last-child)::after {
+    color: rgb(0 0 0 / 1%);
+    content: ",";
+    display: inline-block;
+    width: 0;
+  }
+
   &.filled {
     background-color: var(--background-chip-secondary);
     color: var(--color-text-mark);

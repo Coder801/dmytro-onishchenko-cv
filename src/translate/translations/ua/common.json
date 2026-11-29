@@ -41,5 +41,6 @@
   "sitemap": "Відгуки на вакансії",
   "disciplines": "Напрямки",
   "additionalSkills": "Додаткові навички",
-  "hobbies": "Хобі та захоплення"
+  "hobbies": "Хобі та захоплення",
+  "earlierPositions": "Раніше: {{position}} у {{companies}} ({{period}})"
 }

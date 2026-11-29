@@ -9,7 +9,7 @@ import type { WorkHistory } from "@/types/resume";
 import { Button } from "@/ui/Button";
 import { List } from "@/ui/List";
 import { Typography } from "@/ui/Typography";
-import { trackEvent } from "@/utils";
+import { summarizeEarlierPositions, trackEvent } from "@/utils";
 
 import styles from "./styles.module.scss";
 
@@ -36,6 +36,7 @@ export const WorkHistorySection: FC<WorkHistorySectionProps> = ({
   const initialItems = items.slice(0, INITIAL_ITEMS_COUNT);
   const hiddenItems = items.slice(INITIAL_ITEMS_COUNT);
   const hasMoreItems = hiddenItems.length > 0;
+  const earlier = summarizeEarlierPositions(hiddenItems);
 
   const handleShowMore = () => {
     setIsLoading(true);
@@ -93,6 +94,18 @@ export const WorkHistorySection: FC<WorkHistorySectionProps> = ({
           </div>
         )}
       </div>
+
+      {earlier && !showAll && (
+        // Short CV: the hidden positions in one line, so the whole career
+        // (and the total experience ATS parsers compute) stays in the text
+        <Typography className={styles.earlier}>
+          {t("earlierPositions", {
+            position: earlier.position,
+            companies: earlier.companies.join(", "),
+            period: earlier.period,
+          })}
+        </Typography>
+      )}
 
       {hasMoreItems && !showAll && (
         <Button

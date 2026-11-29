@@ -74,8 +74,7 @@ export const ResumeView: FC<ResumeViewProps> = ({ resumeQuery }) => {
 
   const { first, last } = data.content.profile.name;
   const pageTitle = [
-    first,
-    last,
+    `${first} ${last}`,
     data.content.profile.position,
     data.lang.toUpperCase(),
   ].join(" - ");

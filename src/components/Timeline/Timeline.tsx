@@ -32,7 +32,7 @@ export const Timeline: FC<TimelineProps> = ({
       </Typography>
 
       <Typography className={styles.date} size="s">
-        {formattedStartDate} / {formattedEndDate}
+        {formattedStartDate} - {formattedEndDate}
         {formattedPeriod && (
           <span className={styles.period}>{formattedPeriod}</span>
         )}
