@@ -1,5 +1,5 @@
 import { ENDPOINTS, PROTOCOL } from "@/config/api";
-import { PDF_FILE_NAME } from "@/config/constants";
+import { PDF_A4_LAYOUT_WIDTH, PDF_FILE_NAME } from "@/config/constants";
 
 type DownloadPdfOptions = {
   showAllWorkHistory?: boolean;
@@ -24,6 +24,7 @@ export const downloadPdf = async (
   // Full CV: paginated A4 (the page turns on its @page margins via ?pdf=a4).
   // Short CV: one page as tall as the content.
   const format = options.showAllWorkHistory ? "a4" : "full";
+  const contentWidth = (pdfContent?.scrollWidth || 0) + 32;
 
   if (options.showAllWorkHistory) {
     pageUrl.searchParams.set("showAllWorkHistory", "true");
@@ -41,7 +42,10 @@ export const downloadPdf = async (
         currentLanguage,
         format,
         size: {
-          width: Math.max((pdfContent?.scrollWidth || 0) + 32),
+          // A4: fixed layout width, so the scale (and the text size) does not
+          // depend on the window. One page: the real width, which the height
+          // below was measured at.
+          width: format === "a4" ? PDF_A4_LAYOUT_WIDTH : contentWidth,
           height: Math.max((pdfContent?.scrollHeight || 0) + 32),
         },
       }),

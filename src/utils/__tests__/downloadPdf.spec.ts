@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { ENDPOINTS, PROTOCOL } from "@/config/api";
-import { PDF_FILE_NAME } from "@/config/constants";
+import { PDF_A4_LAYOUT_WIDTH, PDF_FILE_NAME } from "@/config/constants";
 
 import { downloadPdf } from "../downloadPdf";
 
@@ -239,6 +239,8 @@ describe("downloadPdf", () => {
 
     const body = JSON.parse(mockFetch.mock.calls[0][1].body);
     expect(body.format).toBe("a4");
+    // Fixed layout width, not the 800px of the content: same scale on any screen
+    expect(body.size.width).toBe(PDF_A4_LAYOUT_WIDTH);
     const url = new URL(body.currentPage);
     expect(url.searchParams.get("showAllWorkHistory")).toBe("true");
     expect(url.searchParams.get("pdf")).toBe("a4");
