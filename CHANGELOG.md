@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file.
 
+### [1.1.2](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.1.1...v1.1.2) (2026-11-29)
+
 ### 1.1.1 (2026-11-29)
 
 
