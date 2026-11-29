@@ -14,38 +14,30 @@ type SkillsSectionProps = {
   categories?: SkillCategory[];
 };
 
-const SkillChips: FC<{ skills: string[] }> = ({ skills }) => (
-  <Typography className={styles.skills}>
-    {skills.map((skill) => (
-      <Chip key={skill} className={styles.skill}>
-        {skill}
-      </Chip>
-    ))}
-  </Typography>
-);
-
+/**
+ * Categories only define the order of skills: they are rendered as one flat
+ * list without labels, so the section looks the same as a plain skills list.
+ */
 export const SkillsSection: FC<SkillsSectionProps> = ({
   skills,
   categories,
 }) => {
   const { t } = useTranslation("common");
 
+  const items =
+    categories && !isEmpty(categories)
+      ? [...new Set(categories.flatMap((category) => category.skills))]
+      : skills;
+
   return (
     <Section title={t("skills")}>
-      {categories && !isEmpty(categories) ? (
-        <div className={styles.categories}>
-          {categories.map((category) => (
-            <div key={category.category} className={styles.category}>
-              <Typography className={styles.categoryTitle} tag="h5">
-                {category.category}
-              </Typography>
-              <SkillChips skills={category.skills} />
-            </div>
-          ))}
-        </div>
-      ) : (
-        <SkillChips skills={skills} />
-      )}
+      <Typography className={styles.skills}>
+        {items.map((skill) => (
+          <Chip key={skill} className={styles.skill}>
+            {skill}
+          </Chip>
+        ))}
+      </Typography>
     </Section>
   );
 };

@@ -177,10 +177,12 @@
         "Django",
         "Symfony",
         "React/Redux",
-        "JavaScript/TypeScript"
+        "JavaScript/TypeScript",
+        "WebRTC"
       ],
       "description": "Outsourcing projects in banking, e-commerce, and internal tools - React frontends with Node.js, Python (Django), and PHP (Symfony) backends.",
       "keyAchievements": [
+        "Developed a WebRTC-based streaming service for an e-learning platform.",
         "Contributed to the development and maintenance of multiple independent products with different requirements and technology stacks.",
         "Worked with existing codebases, performing refactoring and optimizations to improve stability and performance."
       ]

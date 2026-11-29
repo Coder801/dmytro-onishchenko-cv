@@ -177,10 +177,12 @@
         "Django",
         "Symfony",
         "React/Redux",
-        "JavaScript/TypeScript"
+        "JavaScript/TypeScript",
+        "WebRTC"
       ],
       "description": "Аутсорс-проєкти у банкінгу, e-commerce та internal tools - React-фронтенди з бекендами на Node.js, Python (Django) та PHP (Symfony).",
       "keyAchievements": [
+        "Розробляв стрімінговий сервіс на WebRTC для освітньої платформи.",
         "Брав участь у розробці та підтримці кількох незалежних продуктів з різними вимогами та технічними стеками.",
         "Працював з існуючим кодом, проводив рефакторинг та оптимізацію для підвищення стабільності й продуктивності."
       ]
