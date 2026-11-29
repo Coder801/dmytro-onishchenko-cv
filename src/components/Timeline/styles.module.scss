@@ -9,6 +9,11 @@
     "skills skills";
   grid-template-columns: 2fr 1fr;
 
+  // A4 PDF: a page breaks between entries, not inside one
+  @media print {
+    break-inside: avoid;
+  }
+
   & .position {
     display: block;
     grid-area: position;
