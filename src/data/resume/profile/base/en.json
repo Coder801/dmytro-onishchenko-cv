@@ -88,7 +88,8 @@
       "OpenAI",
       "Django",
       "Laravel",
-      "Symfony"
+      "Symfony",
+      "WebRTC"
     ],
     "social": [
       {
@@ -110,7 +111,7 @@
   },
   "summary": {
     "title": "Summary",
-    "intro": "Software engineer with over 10 years of experience in developing and delivering scalable web and mobile applications. My core expertise lies in frontend development and the modern JavaScript/TypeScript ecosystem. I also have hands-on experience with full-stack development, API design, third-party integrations, and participation across the full software development lifecycle. I value code that truly works — performant, maintainable, and easy to scale. I have experience working in startups as well as in large product and outsourcing companies. I enjoy taking ownership of technical decisions and collaborating closely with designers, project managers, and fellow engineers to build high-quality products."
+    "intro": "Software engineer with over 10 years of experience in developing and delivering scalable web and mobile applications. My core expertise lies in frontend development and the modern JavaScript/TypeScript ecosystem. I also have hands-on experience with full-stack development, API design, third-party integrations, and participation across the full software development lifecycle. I value code that truly works - performant, maintainable, and easy to scale. I have experience working in startups as well as in large product and outsourcing companies. I enjoy taking ownership of technical decisions and collaborating closely with designers, project managers, and fellow engineers to build high-quality products."
   },
   "workHistory": [
     {
@@ -125,7 +126,7 @@
         "RAG",
         "Module Federation"
       ],
-      "description": "Continued driving the UI development for a platform for monitoring and managing cloud servers and virtual machines after the team transitioned to DataCore Software. Focused on scaling the microfrontend architecture and introducing AI-assisted development practices — including LLM-based agent tooling and retrieval-augmented systems — into the engineering workflow.",
+      "description": "Continued driving the UI development for a platform for monitoring and managing cloud servers and virtual machines after the team transitioned to DataCore Software. Focused on scaling the microfrontend architecture and introducing AI-assisted development practices - including LLM-based agent tooling and retrieval-augmented systems - into the engineering workflow.",
       "keyAchievements": [
         "Designed and led the rollout of a Claude Code-based agent architecture (custom agents, skills, and hooks) that automated recurring engineering workflows - code review prep, bug triage, refactoring - increasing development and bug-fixing throughput by 70%.",
         "Built a retrieval-augmented (RAG) knowledge layer over internal documentation and infrastructure runbooks, giving engineers and agents fast, accurate context for incident troubleshooting and onboarding.",
@@ -202,10 +203,12 @@
         "JavaScript/TypeScript",
         "Symfony",
         "Django",
-        "NodeJS"
+        "NodeJS",
+        "WebRTC"
       ],
       "description": "Worked in an outsourcing company on multiple client projects across different domains, including banking, e-commerce, and internal tools. Adapted to various technology stacks and development processes.",
       "keyAchievements": [
+        "Developed a WebRTC-based streaming service for an e-learning platform.",
         "Contributed to the development and maintenance of multiple independent products with different requirements and technology stacks.",
         "Worked with existing codebases, performing refactoring and optimizations to improve stability and performance.",
         "Effectively collaborated with developer teams across different countries."

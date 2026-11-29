@@ -1,5 +1,270 @@
 {
   "profile": {
-    "position": "Software Engineer"
-  }
+    "position": "Senior Full-Stack Engineer | AI",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "NodeJS",
+      "Python",
+      "NextJS",
+      "React",
+      "REST API",
+      "PostgreSQL",
+      "MongoDB",
+      "SQL/NoSQL",
+      "LLM Agents",
+      "RAG",
+      "Claude Code",
+      "OpenAI",
+      "Prompt Engineering",
+      "Docker",
+      "CI/CD",
+      "Monorepo",
+      "Module Federation",
+      "Unit/Integration Testing",
+      "TDD",
+      "React Native",
+      "Electron",
+      "Web3",
+      "Git",
+      "Agile"
+    ],
+    "skillsByCategory": [
+      {
+        "category": "AI / LLM",
+        "skills": [
+          "LLM Agents",
+          "RAG",
+          "Claude Code",
+          "OpenAI",
+          "Prompt Engineering"
+        ]
+      },
+      {
+        "category": "Backend",
+        "skills": [
+          "NodeJS",
+          "Python",
+          "REST API",
+          "PostgreSQL",
+          "MongoDB",
+          "Django"
+        ]
+      },
+      {
+        "category": "Frontend",
+        "skills": [
+          "TypeScript",
+          "React/NextJS",
+          "Module Federation",
+          "React Native",
+          "Electron"
+        ]
+      },
+      {
+        "category": "DevOps & Testing",
+        "skills": [
+          "Docker",
+          "CI/CD",
+          "Monorepo",
+          "Unit/E2E Testing",
+          "TDD"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "intro": "Full-stack engineer with 10+ years of experience shipping web, mobile, and desktop products with TypeScript, React/Next.js, and Node.js. For the last two years I have focused on applied AI: I designed LLM agent workflows on top of Claude Code that increased development and bug-fixing throughput by 70%, and built a RAG knowledge layer over internal documentation. On the backend I build Node.js services and REST APIs on PostgreSQL and have worked with Python (Django) and PHP (Symfony).",
+    "items": []
+  },
+  "workHistory": [
+    {
+      "company": "DataCore Software",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2026-01",
+        "2026-09"
+      ],
+      "skills": [
+        "LLM Agents",
+        "RAG",
+        "Claude Code",
+        "NextJS/React",
+        "TypeScript",
+        "Module Federation"
+      ],
+      "description": "Platform for monitoring and managing cloud servers and virtual machines (continued after the team moved from StarWind to DataCore Software). Owned the microfrontend architecture and led the adoption of AI in the engineering workflow.",
+      "keyAchievements": [
+        "Designed and led the rollout of a Claude Code-based agent architecture (custom agents, skills, and hooks) that automated recurring engineering workflows - code review prep, bug triage, refactoring - increasing development and bug-fixing throughput by 70%.",
+        "Built a retrieval-augmented (RAG) knowledge layer over internal documentation and infrastructure runbooks, giving engineers and agents fast, accurate context for incident troubleshooting and onboarding.",
+        "Mentored 3-4 engineers on adopting AI-assisted development workflows (agent/skill design, prompt structuring, guardrails) and authored internal guidelines that became the team's playbook for AI tool adoption.",
+        "Scaled the Module Federation microfrontend architecture and standardized the codebase."
+      ]
+    },
+    {
+      "company": "Starwind Inc.",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2025-01",
+        "2026-01"
+      ],
+      "skills": [
+        "NextJS/React",
+        "TypeScript",
+        "Module Federation",
+        "Monorepo",
+        "LLM Agents",
+        "Testing"
+      ],
+      "description": "Built the UI of a platform for monitoring and managing cloud servers and virtual machines with NextJS/React and TypeScript, including its microfrontend architecture from the ground up.",
+      "keyAchievements": [
+        "Implemented microfrontends with Module Federation, including a dedicated project for integration and architecture development.",
+        "Built a large share of unit and end-to-end tests from scratch, raising coverage from 0% to roughly 70-80% and reducing regressions.",
+        "Piloted AI-assisted coding workflows using Claude Code agents and skills for repetitive tasks - component scaffolding, PR-review support, test generation - laying the groundwork for the agent-driven development process later scaled at DataCore."
+      ]
+    },
+    {
+      "company": "MetaChain",
+      "position": "Frontend Teamlead",
+      "date": [
+        "2024-04",
+        "2024-12"
+      ],
+      "skills": [
+        "NextJS/React",
+        "NodeJS",
+        "PostgreSQL",
+        "Web3",
+        "Ethers",
+        "VueJS"
+      ],
+      "description": "Delivered a web3 application from scratch to production in roughly 6-8 months on a fixed-time project, leading a team of 3 frontend and 1 backend developer.",
+      "keyAchievements": [
+        "Designed the application architecture from the ground up and integrated the web3 stack (smart contracts, blockchain interactions).",
+        "Worked on backend services and API maintenance (Node.js, PostgreSQL) to support product needs.",
+        "Distributed tasks, conducted code reviews, and facilitated technical syncs."
+      ]
+    },
+    {
+      "company": "AURA",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2021-10",
+        "2024-04"
+      ],
+      "skills": [
+        "React/Redux",
+        "Electron",
+        "React Native",
+        "Browser Extensions",
+        "PWA"
+      ],
+      "description": "Personal data protection product: web, mobile, and desktop apps with a zero-knowledge approach and strict client-side security requirements.",
+      "keyAchievements": [
+        "Independently owned the Electron-based desktop application end-to-end, including adapting web logic for the desktop environment.",
+        "Independently built and maintained the browser extensions integrating with the core product and contributed to the React Native mobile app."
+      ]
+    },
+    {
+      "company": "EPAM Systems",
+      "position": "Senior Software Engineer",
+      "date": [
+        "2020-02",
+        "2021-10"
+      ],
+      "skills": [
+        "NodeJS",
+        "Django",
+        "Symfony",
+        "React/Redux",
+        "JavaScript/TypeScript",
+        "WebRTC"
+      ],
+      "description": "Outsourcing projects in banking, e-commerce, and internal tools - React frontends with Node.js, Python (Django), and PHP (Symfony) backends.",
+      "keyAchievements": [
+        "Developed a WebRTC-based streaming service for an e-learning platform.",
+        "Contributed to the development and maintenance of multiple independent products with different requirements and technology stacks.",
+        "Worked with existing codebases, performing refactoring and optimizations to improve stability and performance."
+      ]
+    },
+    {
+      "company": "ZEO Alliance",
+      "position": "Frontend Developer",
+      "date": [
+        "2016-08",
+        "2020-02"
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Sentry",
+        "React Native"
+      ],
+      "description": "High-load web interfaces in marketing and R&D teams, including metrics, A/B tests, and user data analysis to improve KPIs.",
+      "keyAchievements": [
+        "Implemented a metrics and analytics system to track user activity and evaluate the effectiveness of new features.",
+        "Optimized the email campaign preparation process, reducing the time to launch mailings by roughly 50%."
+      ]
+    },
+    {
+      "company": "ARIO Industrial Inc",
+      "position": "Frontend Developer",
+      "date": [
+        "2013-04",
+        "2016-07"
+      ],
+      "skills": [
+        "JavaScript",
+        "Symfony",
+        "Laravel"
+      ],
+      "description": "Worked on large-scale commercial projects and e-commerce websites, including adaptive mobile applications.",
+      "keyAchievements": [
+        "Developed and maintained high-traffic websites and e-commerce platforms with responsive interfaces.",
+        "Built and optimized adaptive mobile applications to enhance UX and performance.",
+        "Collaborated with product and design teams to implement new features and improve conversion rates."
+      ]
+    },
+    {
+      "company": "GeeksForLess Inc",
+      "position": "Markup Developer",
+      "date": [
+        "2011-11",
+        "2013-04"
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SQL"
+      ],
+      "description": "Converted design mockups into clean HTML/CSS/JS code. Produced web layouts, promotional materials, and logos.",
+      "keyAchievements": [
+        "Translated design mockups into pixel-perfect, responsive web pages using HTML, CSS, and JS.",
+        "Developed web layouts and interactive elements for marketing campaigns.",
+        "Created logos and visual assets for branding and promotional materials."
+      ]
+    },
+    {
+      "company": "GeeksForLess Inc",
+      "position": "Data Analyst",
+      "date": [
+        "2011-04",
+        "2011-10"
+      ],
+      "skills": [
+        "JavaScript",
+        "MSSQL",
+        "SQL",
+        "RegExp"
+      ],
+      "description": "Built data extraction agents, performed data transformation and cleaning, and loaded results into SQL databases using ETL frameworks.",
+      "keyAchievements": [
+        "Developed ETL pipelines for automated extraction and processing of data from multiple sources.",
+        "Performed data cleaning and transformation to improve quality and consistency.",
+        "Loaded processed data into SQL databases, optimizing ETL performance and reliability."
+      ]
+    }
+  ]
 }

@@ -26,7 +26,7 @@ export const HobbiesSection: FC<HobbiesSectionProps> = ({ items }) => {
         items={items.map((item) => (
           <>
             <span className={styles.itemTitle}>{item.title}</span>
-            {item.description ? ` — ${item.description}` : ""}
+            {item.description ? ` - ${item.description}` : ""}
           </>
         ))}
       />

@@ -24,7 +24,7 @@ export const AchievementsSection: FC<AchievementsSectionProps> = ({
           <>
             <span className={styles.title}>{item.title} </span>
             <em>{item.organization ? ` (${item.organization})` : ""}</em>
-            {item.description ? ` — ${item.description}` : ""}
+            {item.description ? ` - ${item.description}` : ""}
           </>
         ))}
       />

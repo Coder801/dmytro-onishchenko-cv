@@ -44,7 +44,7 @@ export const AdditionalSkillsSection: FC<AdditionalSkillsSectionProps> = ({
         items={items.map((item) => (
           <>
             <span className={styles.itemTitle}>{item.title}</span>
-            {item.description ? ` — ${item.description}` : ""}
+            {item.description ? ` - ${item.description}` : ""}
           </>
         ))}
       />
