@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+### [1.2.1](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.2.0...v1.2.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **pdf:** fixed layout width for the A4 PDF ([4a9c332](https://github.com/Coder801/dmytro-onishchenko-cv/commit/4a9c33221c1544edb7093b7c27476bd39ce620ef))
+
 ## [1.2.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.1.3...v1.2.0) (2026-11-29)
 
 
