@@ -1,15 +1,37 @@
-#!/usr/bin/env sh
-. "$(dirname -- "$0")/_/husky.sh"
+# Cut a release (standard-version: bump the version, update CHANGELOG.md, tag)
+# after a local `git merge <branch>` into main/master.
 
-# Get current branch name
 BRANCH=$(git branch --show-current)
+case "$BRANCH" in
+  main | master) ;;
+  *) exit 0 ;;
+esac
 
-# Check if we merged into master/main
-if [ "$BRANCH" = "master" ] || [ "$BRANCH" = "main" ]; then
-  echo "🚀 Detected merge to $BRANCH - running standard-version..."
+# Only a local `git merge`, not `git pull`: a pull brings in commits that were
+# merged and released elsewhere, and must not cut a release of its own.
+# The reflog subject is "merge <name>: ..." for git merge, "pull ...: ..." for git pull.
+SUBJECT=$(git reflog -1 --format=%gs)
+case "$SUBJECT" in
+  "merge "*) ;;
+  *) exit 0 ;;
+esac
 
-  # Run standard-version to bump version and generate changelog
-  yarn run release
-
-  echo "✅ Version bumped and changelog updated!"
+# Merging a remote-tracking branch (git merge origin/main) is a pull in two steps.
+MERGED=${SUBJECT#merge }
+MERGED=${MERGED%%:*}
+if git show-ref --verify --quiet "refs/remotes/$MERGED"; then
+  exit 0
 fi
+
+# Git runs post-merge before it removes MERGE_HEAD, and while that file exists
+# it refuses the release commit ("cannot do a partial commit during a merge").
+# The merge commit is already made at this point, so the merge state is stale.
+GIT_DIR=$(git rev-parse --git-dir)
+if [ -f "$GIT_DIR/MERGE_HEAD" ] &&
+  [ "$(git rev-parse -q --verify HEAD^2)" = "$(head -n 1 "$GIT_DIR/MERGE_HEAD")" ]; then
+  rm -f "$GIT_DIR/MERGE_HEAD" "$GIT_DIR/MERGE_MSG" "$GIT_DIR/MERGE_MODE"
+fi
+
+echo "🚀 Merged $MERGED into $BRANCH - running standard-version..."
+yarn run release
+echo "✅ Version bumped and changelog updated. Publish: git push --follow-tags origin $BRANCH"
