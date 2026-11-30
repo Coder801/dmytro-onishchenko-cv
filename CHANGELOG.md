@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.5.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.4.0...v1.5.0) (2026-11-30)
+
+
+### Features
+
+* **data:** one StarWind / DataCore entry, more skills, 15 years ([dda6d8d](https://github.com/Coder801/dmytro-onishchenko-cv/commit/dda6d8de2eb3528e6379d5d5f830cfbcaef43ffd))
+
 ## [1.4.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.3.0...v1.4.0) (2026-11-29)
 
 
