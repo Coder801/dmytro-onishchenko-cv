@@ -133,7 +133,6 @@
       "keyAchievements": [
         "Started with AI-assisted coding on Claude Code (scaffolding, PR-review support, test generation), then designed and led a team-wide agent architecture (custom agents, skills, hooks) automating code review prep, bug triage, and refactoring - increasing development and bug-fixing throughput by 70%.",
         "Built a RAG knowledge layer over internal documentation and infrastructure runbooks, giving engineers and agents accurate context for incident troubleshooting and onboarding.",
-        "Mentored 3-4 engineers on AI-assisted development (agent/skill design, prompting, guardrails) and wrote the internal guidelines that became the team's AI adoption playbook.",
         "Built the Module Federation microfrontend architecture from the ground up, including a dedicated integration project, then scaled it and standardized the codebase.",
         "Built a large share of unit and end-to-end tests from scratch, raising coverage from 0% to roughly 70-80% and reducing regressions."
       ]
@@ -178,7 +177,8 @@
       "description": "Personal data protection product: web, mobile, and desktop apps with a zero-knowledge approach and strict client-side security requirements.",
       "keyAchievements": [
         "Independently owned the Electron-based desktop application end-to-end, including adapting web logic for the desktop environment.",
-        "Independently built and maintained the browser extensions integrating with the core product and contributed to the React Native mobile app."
+        "Independently built and maintained the browser extensions integrating with the core product and contributed to the React Native mobile app.",
+        "Mentored 3-4 engineers and wrote internal guidelines that became the team's development playbook."
       ]
     },
     {
