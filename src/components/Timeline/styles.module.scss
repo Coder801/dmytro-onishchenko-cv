@@ -7,7 +7,11 @@
     "position date"
     "description description"
     "skills skills";
-  grid-template-columns: 2fr 1fr;
+
+  // The date takes only its own width, the title gets the rest: a long
+  // "Position :: Company" stays on one line with its dates (ATS parsers read
+  // the title, company and dates from one line)
+  grid-template-columns: minmax(0, 1fr) auto;
 
   // A4 PDF: a page breaks between entries, not inside one
   @media print {

@@ -27,7 +27,20 @@
       "Electron",
       "Web3",
       "Git",
-      "Agile"
+      "Agile",
+      "WebSocket",
+      "SSE",
+      "Real-time",
+      "Redis",
+      "GraphQL",
+      "Redux",
+      "AWS",
+      "Azure",
+      "FastAPI",
+      "Jest",
+      "Playwright",
+      "WebRTC",
+      "Microservices"
     ],
     "skillsByCategory": [
       {
@@ -45,10 +58,23 @@
         "skills": [
           "NodeJS",
           "Python",
+          "FastAPI",
+          "Django",
           "REST API",
+          "GraphQL",
+          "Microservices",
           "PostgreSQL",
           "MongoDB",
-          "Django"
+          "Redis"
+        ]
+      },
+      {
+        "category": "Real-time",
+        "skills": [
+          "Real-time",
+          "WebSocket",
+          "SSE",
+          "WebRTC"
         ]
       },
       {
@@ -56,73 +82,60 @@
         "skills": [
           "TypeScript",
           "React/NextJS",
+          "Redux",
           "Module Federation",
           "React Native",
           "Electron"
         ]
       },
       {
-        "category": "DevOps & Testing",
+        "category": "Cloud, DevOps & Testing",
         "skills": [
+          "AWS",
+          "Azure",
           "Docker",
           "CI/CD",
+          "Git",
           "Monorepo",
           "Unit/E2E Testing",
+          "Jest",
+          "Playwright",
           "TDD"
         ]
       }
     ]
   },
   "summary": {
-    "intro": "Full-stack інженер із понад 10-річним досвідом розробки та запуску веб-, мобільних і desktop-продуктів на TypeScript, React/Next.js та Node.js. Останні два роки зосереджений на прикладному AI: спроєктував workflow на базі LLM-агентів у Claude Code, що пришвидшили розробку та виправлення багів на 70%, і побудував RAG-шар над внутрішньою документацією. На бекенді створюю Node.js-сервіси та REST API на PostgreSQL, працював з Python (Django) та PHP (Symfony).",
+    "intro": "Full-stack інженер із 15-річним досвідом розробки та запуску веб-, мобільних і desktop-продуктів на TypeScript, React/Next.js та Node.js. Останні два роки зосереджений на прикладному AI: спроєктував workflow на базі LLM-агентів у Claude Code, що пришвидшили розробку та виправлення багів на 70%, і побудував RAG-шар над внутрішньою документацією. На бекенді створюю Node.js-сервіси та REST API на PostgreSQL, працював з Python (Django) та PHP (Symfony).",
     "items": []
   },
   "workHistory": [
     {
-      "company": "DataCore Software",
+      "company": "StarWind / DataCore Software",
       "position": "Senior Software Engineer",
       "date": [
-        "2026-01",
+        "2025-01",
         "2026-09"
       ],
       "skills": [
         "LLM Agents",
         "RAG",
         "Claude Code",
-        "NextJS/React",
-        "TypeScript",
-        "Module Federation",
         "Embeddings",
-        "Vector DB"
-      ],
-      "description": "Платформа моніторингу та управління хмарними серверами та віртуальними машинами (продовження роботи після переходу команди зі StarWind у DataCore Software). Відповідав за мікрофронтенд-архітектуру та очолив впровадження AI у процес розробки.",
-      "keyAchievements": [
-        "Спроєктував та впровадив архітектуру агентів на базі Claude Code (кастомні agents, skills та hooks), що автоматизувала повторювані інженерні процеси - підготовку до код-рев'ю, тріаж багів, рефакторинг - пришвидшивши розробку та виправлення багів на 70%.",
-        "Побудував RAG-шар над внутрішньою документацією та runbook'ами, що дав інженерам та агентам швидкий і точний контекст для розслідування інцидентів та онбордингу.",
-        "Менторив 3-4 інженерів у впровадженні AI-практик розробки (дизайн agents/skills, побудова промптів, guardrails) та створив внутрішні гайдлайни, що стали командним playbook з адаптації AI-інструментів.",
-        "Масштабував мікрофронтенд-архітектуру на Module Federation та стандартизував кодову базу."
-      ]
-    },
-    {
-      "company": "Starwind Inc.",
-      "position": "Senior Software Engineer",
-      "date": [
-        "2025-01",
-        "2026-01"
-      ],
-      "skills": [
+        "Vector DB",
         "NextJS/React",
         "TypeScript",
         "Module Federation",
         "Monorepo",
-        "LLM Agents",
         "Testing"
       ],
-      "description": "Розробляв UI платформи моніторингу та управління хмарними серверами та віртуальними машинами на NextJS/React та TypeScript, включно з мікрофронтенд-архітектурою з нуля.",
+      "description": "Платформа управління хмарними серверами та VM: почав у StarWind і продовжив у DataCore Software після переходу команди. Розробляв UI на NextJS/React та TypeScript, відповідав за мікрофронтенд-архітектуру та очолив впровадження AI в розробку.",
       "keyAchievements": [
-        "Впровадив мікрофронтенди з Module Federation, включно з окремим проєктом для інтеграції та розвитку архітектури.",
-        "Розробив значну частину unit та end-to-end тестів з нуля, піднявши покриття з 0% до приблизно 70-80% та зменшивши кількість регресій.",
-        "Пілотував AI-практики розробки на базі Claude Code agents та skills для рутинних задач - скафолдинг компонентів, підтримка PR-рев'ю, генерація тестів - заклавши основу для agent-driven процесу, що пізніше масштабувався в DataCore."
+        "Почав з AI-практик на Claude Code (скафолдинг, PR-рев'ю, генерація тестів), потім спроєктував командну архітектуру агентів (agents, skills, hooks), що автоматизувала код-рев'ю, тріаж багів та рефакторинг - пришвидшивши розробку та виправлення багів на 70%.",
+        "Побудував RAG-шар над внутрішньою документацією та runbook'ами - точний контекст для інженерів та агентів при розслідуванні інцидентів та онбордингу.",
+        "Менторив 3-4 інженерів з AI-практик (дизайн agents/skills, промпти, guardrails) та написав гайдлайни, що стали командним playbook з впровадження AI.",
+        "Побудував мікрофронтенд-архітектуру на Module Federation з нуля, включно з окремим інтеграційним проєктом, потім масштабував її та стандартизував кодову базу.",
+        "Розробив значну частину unit та end-to-end тестів з нуля, піднявши покриття з 0% до 70-80% та зменшивши кількість регресій."
       ]
     },
     {

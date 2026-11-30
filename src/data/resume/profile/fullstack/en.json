@@ -27,7 +27,20 @@
       "Electron",
       "Web3",
       "Git",
-      "Agile"
+      "Agile",
+      "WebSocket",
+      "SSE",
+      "Real-time",
+      "Redis",
+      "GraphQL",
+      "Redux",
+      "AWS",
+      "Azure",
+      "FastAPI",
+      "Jest",
+      "Playwright",
+      "WebRTC",
+      "Microservices"
     ],
     "skillsByCategory": [
       {
@@ -45,10 +58,23 @@
         "skills": [
           "NodeJS",
           "Python",
+          "FastAPI",
+          "Django",
           "REST API",
+          "GraphQL",
+          "Microservices",
           "PostgreSQL",
           "MongoDB",
-          "Django"
+          "Redis"
+        ]
+      },
+      {
+        "category": "Real-time",
+        "skills": [
+          "Real-time",
+          "WebSocket",
+          "SSE",
+          "WebRTC"
         ]
       },
       {
@@ -56,73 +82,60 @@
         "skills": [
           "TypeScript",
           "React/NextJS",
+          "Redux",
           "Module Federation",
           "React Native",
           "Electron"
         ]
       },
       {
-        "category": "DevOps & Testing",
+        "category": "Cloud, DevOps & Testing",
         "skills": [
+          "AWS",
+          "Azure",
           "Docker",
           "CI/CD",
+          "Git",
           "Monorepo",
           "Unit/E2E Testing",
+          "Jest",
+          "Playwright",
           "TDD"
         ]
       }
     ]
   },
   "summary": {
-    "intro": "Full-stack engineer with 10+ years of experience shipping web, mobile, and desktop products with TypeScript, React/Next.js, and Node.js. For the last two years I have focused on applied AI: I designed LLM agent workflows on top of Claude Code that increased development and bug-fixing throughput by 70%, and built a RAG knowledge layer over internal documentation. On the backend I build Node.js services and REST APIs on PostgreSQL and have worked with Python (Django) and PHP (Symfony).",
+    "intro": "Full-stack engineer with 15 years of experience shipping web, mobile, and desktop products with TypeScript, React/Next.js, and Node.js. For the last two years I have focused on applied AI: I designed LLM agent workflows on top of Claude Code that increased development and bug-fixing throughput by 70%, and built a RAG knowledge layer over internal documentation. On the backend I build Node.js services and REST APIs on PostgreSQL and have worked with Python (Django) and PHP (Symfony).",
     "items": []
   },
   "workHistory": [
     {
-      "company": "DataCore Software",
+      "company": "StarWind / DataCore Software",
       "position": "Senior Software Engineer",
       "date": [
-        "2026-01",
+        "2025-01",
         "2026-09"
       ],
       "skills": [
         "LLM Agents",
         "RAG",
         "Claude Code",
-        "NextJS/React",
-        "TypeScript",
-        "Module Federation",
         "Embeddings",
-        "Vector DB"
-      ],
-      "description": "Platform for monitoring and managing cloud servers and virtual machines (continued after the team moved from StarWind to DataCore Software). Owned the microfrontend architecture and led the adoption of AI in the engineering workflow.",
-      "keyAchievements": [
-        "Designed and led the rollout of a Claude Code-based agent architecture (custom agents, skills, and hooks) that automated recurring engineering workflows - code review prep, bug triage, refactoring - increasing development and bug-fixing throughput by 70%.",
-        "Built a retrieval-augmented (RAG) knowledge layer over internal documentation and infrastructure runbooks, giving engineers and agents fast, accurate context for incident troubleshooting and onboarding.",
-        "Mentored 3-4 engineers on adopting AI-assisted development workflows (agent/skill design, prompt structuring, guardrails) and authored internal guidelines that became the team's playbook for AI tool adoption.",
-        "Scaled the Module Federation microfrontend architecture and standardized the codebase."
-      ]
-    },
-    {
-      "company": "Starwind Inc.",
-      "position": "Senior Software Engineer",
-      "date": [
-        "2025-01",
-        "2026-01"
-      ],
-      "skills": [
+        "Vector DB",
         "NextJS/React",
         "TypeScript",
         "Module Federation",
         "Monorepo",
-        "LLM Agents",
         "Testing"
       ],
-      "description": "Built the UI of a platform for monitoring and managing cloud servers and virtual machines with NextJS/React and TypeScript, including its microfrontend architecture from the ground up.",
+      "description": "Cloud server and VM management platform, started at StarWind and continued at DataCore Software after the team moved. Built the UI with NextJS/React and TypeScript, owned the microfrontend architecture, and led AI adoption in engineering.",
       "keyAchievements": [
-        "Implemented microfrontends with Module Federation, including a dedicated project for integration and architecture development.",
-        "Built a large share of unit and end-to-end tests from scratch, raising coverage from 0% to roughly 70-80% and reducing regressions.",
-        "Piloted AI-assisted coding workflows using Claude Code agents and skills for repetitive tasks - component scaffolding, PR-review support, test generation - laying the groundwork for the agent-driven development process later scaled at DataCore."
+        "Started with AI-assisted coding on Claude Code (scaffolding, PR-review support, test generation), then designed and led a team-wide agent architecture (custom agents, skills, hooks) automating code review prep, bug triage, and refactoring - increasing development and bug-fixing throughput by 70%.",
+        "Built a RAG knowledge layer over internal documentation and infrastructure runbooks, giving engineers and agents accurate context for incident troubleshooting and onboarding.",
+        "Mentored 3-4 engineers on AI-assisted development (agent/skill design, prompting, guardrails) and wrote the internal guidelines that became the team's AI adoption playbook.",
+        "Built the Module Federation microfrontend architecture from the ground up, including a dedicated integration project, then scaled it and standardized the codebase.",
+        "Built a large share of unit and end-to-end tests from scratch, raising coverage from 0% to roughly 70-80% and reducing regressions."
       ]
     },
     {
