@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.5.0...v1.6.0) (2026-11-30)
+
+
+### Features
+
+* **data:** move mentoring to AURA, plain wording in UA ([2bd76a3](https://github.com/Coder801/dmytro-onishchenko-cv/commit/2bd76a3284e617b97509a611ab1e06a03f03d795))
+
 ## [1.5.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.4.0...v1.5.0) (2026-11-30)
 
 
