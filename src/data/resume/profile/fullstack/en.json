@@ -29,15 +29,10 @@
       "Git",
       "Agile",
       "WebSocket",
-      "SSE",
-      "Real-time",
       "Redis",
       "GraphQL",
-      "Redux",
       "AWS",
-      "Azure",
       "FastAPI",
-      "Jest",
       "Playwright",
       "WebRTC",
       "Microservices"
@@ -71,9 +66,7 @@
       {
         "category": "Real-time",
         "skills": [
-          "Real-time",
           "WebSocket",
-          "SSE",
           "WebRTC"
         ]
       },
@@ -82,7 +75,6 @@
         "skills": [
           "TypeScript",
           "React/NextJS",
-          "Redux",
           "Module Federation",
           "React Native",
           "Electron"
@@ -92,13 +84,11 @@
         "category": "Cloud, DevOps & Testing",
         "skills": [
           "AWS",
-          "Azure",
           "Docker",
           "CI/CD",
           "Git",
           "Monorepo",
           "Unit/E2E Testing",
-          "Jest",
           "Playwright",
           "TDD"
         ]
