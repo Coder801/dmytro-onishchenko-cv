@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.7.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.6.0...v1.7.0) (2026-12-02)
+
+
+### Features
+
+* **data:** title "Senior Software Engineer | AI Engineer" ([3a9da59](https://github.com/Coder801/dmytro-onishchenko-cv/commit/3a9da5907cacaa07e17e3abfa68eb91d9722731a))
+
 ## [1.6.0](https://github.com/Coder801/dmytro-onishchenko-cv/compare/v1.5.0...v1.6.0) (2026-11-30)
 
 
