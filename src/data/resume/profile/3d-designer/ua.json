@@ -4,6 +4,8 @@
     "skills": [
       "AutoCAD",
       "Fusion 360",
+      "SolidWorks",
+      "Blender",
       "Autodesk Design Review",
       "3D-моделювання",
       "Параметричне моделювання",
@@ -35,7 +37,20 @@
       "Калібрування принтера та підготовка до друку",
       "Швидке прототипування",
       "Складання специфікацій (BOM)",
-      "Реверс-інжиніринг"
+      "Реверс-інжиніринг",
+      "SolidWorks",
+      "Blender",
+      "Документація за ДСТУ",
+      "Специфікації",
+      "ESP32",
+      "CAN-шина (MCP2515)",
+      "OBD2",
+      "UART",
+      "Пайка",
+      "FPV: Betaflight, ELRS, ArduPilot",
+      "Linux (CLI, bash, ssh)",
+      "Raspberry Pi",
+      "OctoPrint"
     ]
   }
 }

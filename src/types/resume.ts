@@ -101,4 +101,10 @@ export type DeepPartial<T> = T extends object
   ? { [K in keyof T]?: DeepPartial<T[K]> }
   : T;
 
-export type ResumeOverride = DeepPartial<Resume>;
+export type ResumeOverride = DeepPartial<Resume> & {
+  /**
+   * Entries placed before the inherited `workHistory` (e.g. a job that only
+   * belongs to one role). Applied after the layer's own `workHistory`, if any.
+   */
+  workHistoryPrepend?: WorkHistory[];
+};
