@@ -91,4 +91,18 @@ describe("mergeResume", () => {
 
     expect(baseResume.workHistory).toBe(originalWorkHistory);
   });
+
+  it("prepends workHistoryPrepend entries before the inherited work history", () => {
+    const newJob = {
+      company: "New Co",
+      position: "Designer",
+      date: ["2026-10"] as [string],
+      description: "New job.",
+    };
+    const result = mergeResume(baseResume, { workHistoryPrepend: [newJob] });
+
+    expect(result.workHistory).toEqual([newJob, ...baseResume.workHistory]);
+    expect(result).not.toHaveProperty("workHistoryPrepend");
+    expect(baseResume.workHistory).toHaveLength(1);
+  });
 });

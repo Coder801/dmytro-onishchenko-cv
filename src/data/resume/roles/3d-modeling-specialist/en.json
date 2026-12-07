@@ -1,0 +1,96 @@
+{
+  "profile": {
+    "position": "3D Modeling Specialist / CAD Engineer",
+    "skills": [
+      "Fusion 360",
+      "SolidWorks",
+      "AutoCAD",
+      "3D Modeling",
+      "Parametric Design",
+      "Electronics Enclosures",
+      "Technical Drafting",
+      "DSTU-compliant Documentation",
+      "Specifications",
+      "FDM 3D Printing",
+      "Resin (SLA/DLP) Printing",
+      "ESP32",
+      "CAN Bus",
+      "UART",
+      "FPV (Betaflight, ELRS, ArduPilot)",
+      "Soldering",
+      "Linux",
+      "Raspberry Pi"
+    ]
+  },
+  "summary": {
+    "intro": "3D modeling specialist and design engineer. 8+ years of hands-on 3D modeling and printing (FDM and resin) in personal projects: enclosures for electronics and displays, mounts, assembly tools and jigs - from model to finished physical product. Main tool is Fusion 360; also work in SolidWorks (parts and assemblies) and Blender. Currently a design engineer at KIEP: producing AutoCAD drawings, preparing documentation to DSTU standards, compiling specifications and coordinating design decisions with adjacent departments. Practical electronics experience: ESP32, CAN bus (own OBD2 emulator), UART, building, soldering and flashing FPV drones (Betaflight, ELRS, ArduPilot). 10+ years of commercial software development bring a systematic approach, confident Linux skills and an understanding of how the electronics inside an enclosure work."
+  },
+  "workHistoryPrepend": [
+    {
+      "company": "Kyiv Research and Design Institute \"Energoproject\" (KIEP)",
+      "position": "Design Engineer, Communications Department",
+      "date": [
+        "2026-10"
+      ],
+      "skills": [
+        "AutoCAD",
+        "DSTU",
+        "Specifications",
+        "Design Documentation"
+      ],
+      "description": "Developing communications design documentation for energy infrastructure facilities (details under NDA): drawings of buildings and communication lines.",
+      "keyAchievements": [
+        "Produce drawings of buildings and communication line routes in AutoCAD 2D using block libraries and sheet templates.",
+        "Prepare design documentation sets in accordance with DSTU standards.",
+        "Compile equipment and material specifications.",
+        "Coordinate design decisions with adjacent departments and revise drawings based on review comments."
+      ]
+    }
+  ],
+  "additionalSkills": {
+    "title": "3D Projects with Electronics",
+    "skills": [],
+    "items": [
+      {
+        "title": "ESP32 OBD2 Emulator",
+        "description": "Built an OBD2 emulator on ESP32 with an MCP2515 CAN controller that responds to PID requests from diagnostic scanners. Designed and printed its enclosure."
+      },
+      {
+        "title": "Enclosures for Electronics & Displays",
+        "description": "Design enclosures for boards and displays, accounting for board fit, connector cutouts and assembly; print them on FDM and resin printers."
+      },
+      {
+        "title": "Assembly Tools & Jigs",
+        "description": "Design jigs and assembly fixtures for accurate, repeatable assembly."
+      },
+      {
+        "title": "FPV: Mounts, Building & Firmware",
+        "description": "Design mounts for FPV drones; build and solder drones, flash flight controllers (Betaflight, ArduPilot) and ELRS receivers, configure UART peripherals."
+      },
+      {
+        "title": "Raspberry Pi: OctoPrint & Plotter",
+        "description": "Set up a Raspberry Pi with OctoPrint to control a 3D printer, later converting the printer into a plotter."
+      },
+      {
+        "title": "8+ Years of 3D Printing",
+        "description": "FDM and resin printing in personal projects: 100+ models, printer calibration, material selection and slicer tuning (Cura, OrcaSlicer, Bambu Studio)."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "title": "Hackathon Contributor",
+      "organization": "Killhouse (3rd OShBr)",
+      "description": "Completed courses on drone management and assembly. Participated in a hackathon focused on developing software for drones."
+    }
+  ],
+  "hobbies": [
+    {
+      "title": "3D Printing & Electronics",
+      "description": "Design and print my own devices; experiment with ESP32, FPV and new printing materials."
+    }
+  ],
+  "layout": {
+    "workHistoryAtEnd": true
+  }
+}

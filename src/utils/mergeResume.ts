@@ -33,7 +33,11 @@ export const mergeResume = (
   base: Resume,
   ...overrides: ResumeOverride[]
 ): Resume =>
-  overrides.reduce<Resume>(
-    (acc, override) => deepMergeInto(acc, override as DeepPartialUnknown),
-    base
-  );
+  overrides.reduce<Resume>((acc, override) => {
+    const { workHistoryPrepend, ...rest } = override;
+    const merged = deepMergeInto(acc, rest as DeepPartialUnknown);
+
+    return workHistoryPrepend?.length
+      ? { ...merged, workHistory: [...workHistoryPrepend, ...merged.workHistory] }
+      : merged;
+  }, base);

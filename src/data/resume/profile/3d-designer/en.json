@@ -4,6 +4,8 @@
     "skills": [
       "AutoCAD",
       "Fusion 360",
+      "SolidWorks",
+      "Blender",
       "Autodesk Design Review",
       "3D Modeling",
       "Parametric Design",
@@ -35,7 +37,20 @@
       "Print Bed Calibration & Slicing",
       "Rapid Prototyping",
       "BOM Preparation",
-      "Reverse Engineering"
+      "Reverse Engineering",
+      "SolidWorks",
+      "Blender",
+      "DSTU-compliant Documentation",
+      "Specifications",
+      "ESP32",
+      "CAN Bus (MCP2515)",
+      "OBD2",
+      "UART",
+      "Soldering",
+      "FPV: Betaflight, ELRS, ArduPilot",
+      "Linux (CLI, bash, ssh)",
+      "Raspberry Pi",
+      "OctoPrint"
     ]
   }
 }

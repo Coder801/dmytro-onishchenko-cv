@@ -9,6 +9,7 @@ export const DISCIPLINE_ROLES = [
   "ai-engineer",
   "junior-embedded-software-engineer",
   "3d-designer",
+  "3d-modeling-specialist",
 ] as const;
 
 export const listRoles = (): string[] => [...DISCIPLINE_ROLES];
